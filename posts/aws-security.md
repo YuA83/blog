@@ -1,0 +1,27 @@
+# 보안, 자격 증명 및 규정 준수
+- AWS Artifact
+- AWS Audit Manager
+- Certificate Manager
+- CloudHSM
+- Cognito
+- Detective
+- Directory Service
+- AWS Firewall Manager
+- GuardDuty
+- IAM
+- IAM Identity Center
+- Amazon Inspector
+- Key Management Service
+- Amazon Macie
+- AWS Payment Cryptography
+- AWS Private Certificate Authority
+- Resource Access Manager
+- Secrets Manager
+- AWS Security Agent
+- Security Hub
+- Security Hub CSPM
+- AWS Security Incident Response
+- Security Lake
+- AWS Signer
+- Amazon Verified Permission
+- WAF & Shield
