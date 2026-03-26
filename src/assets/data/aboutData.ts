@@ -16,7 +16,8 @@ export interface CoverLetterSection {
 const aboutData = {
   intro:
       "이 공간은 개발과 일상에서 배운 것들을 기록하는 개인 블로그입니다.\n" +
-      "글을 쓰며 생각을 정리하고, 그 과정에서 누군가에게도 도움이 되길 바랍니다.",
+      "글을 쓰며 생각을 정리하고, 그 과정에서 누군가에게도 도움이 되길 바랍니다.\n" +
+      "틀린 부분이나 질문은 Discussions에 남겨주세요 🙏🏻",
 
   profile: [
     { icon: '🎂', text: '1998년생' },
@@ -45,16 +46,17 @@ const aboutData = {
     { k: "email", v: "yua._.83@icloud.com" },
     { k: "git", v: "https://github.com/YuA83" },
     { k: "linkedin", v: "https://www.linkedin.com/in/yua83" },
+    { k: "Discussions", v: "https://github.com/YuA83/maru-log/discussions" },
   ],
 
   /* ── 경력 기술서 ── */
   resume: [
     {
-      name: "프로젝트명을 입력하세요",
-      client: "발주처를 입력하세요",
+      name: "프로젝트명",
+      client: "발주처",
       period: "2024.01 – 2024.06",
-      role: "주업무 내용을 입력하세요",
-      note: "특이사항을 입력하세요. 없으면 이 줄을 삭제하세요.",
+      role: "업무 내용",
+      note: "특이사항",
     },
   ] as ResumeProject[],
 

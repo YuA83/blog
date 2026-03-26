@@ -117,11 +117,11 @@ const CATEGORY = {
 export const posts: PostMeta[] = [
 
   {
-    slug: "sample",
-    title: "[SAMPLE] 첫 번째 포스트에 오신 것을 환영합니다",
-    date: "2026-03-19",
-    description: "블로그를 시작하며 앞으로 다룰 주제들과 계획을 소개합니다.",
-    tags: [ "일상" ],
-    category: CATEGORY.DAILY,
+    slug: "aws-security",
+    title: "[AWS] Security, Identity, Compliance",
+    date: "2026-03-26",
+    description: "AWS 보안, 자격증명, 규정준수",
+    tags: [ "AWS" ],
+    category: CATEGORY.AWS,
   },
 ]
